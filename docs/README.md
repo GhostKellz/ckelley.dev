@@ -45,3 +45,5 @@ production behind Cloudflare. For a high-level summary and quick start, see the
 - **Source:** `src/` (pages, components, layouts, styles)
 - **Diagrams:** `src/components/diagram/` (frame/lane/node primitives + `flows/`)
 - **Tokens & primitives:** `src/styles/global.css`
+
+- [Automatic deployment](deployment-automation.md) — push-to-deploy flow, origin operations, and rollback.
